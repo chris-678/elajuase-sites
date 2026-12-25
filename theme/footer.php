@@ -42,6 +42,7 @@
     <div class="foot-base">
       <span>© <?php echo esc_html(date('Y')); ?> <?php echo esc_html(ej_site_name()); ?>. All artworks © their artists.</span>
       <?php $sister = ej_sister(); ?><span>Sister gallery — <a href="<?php echo esc_url($sister['url']); ?>"><?php echo esc_html($sister['name']); ?></a></span>
+      <span><a href="https://skillzversity.com">Powered by Skillzversity</a></span>
     </div>
   </div>
 </footer>

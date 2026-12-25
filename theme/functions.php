@@ -6,7 +6,7 @@
  */
 if (!defined('ABSPATH')) exit;
 
-const EJ_THEME_VERSION = '1.0.1';
+const EJ_THEME_VERSION = '1.0.2';
 
 /* ---------- Site expression ---------- */
 function ej_expression() {
